@@ -1,26 +1,21 @@
-import React from 'react';
-import logo from './logo.svg';
-import './App.css';
+import React from "react";
+import "./App.css"; // O tu archivo de estilos principal
+import CarList from "./components/CarList"; // Importa el componente CarList
 
-function App() {
+const App: React.FC = () => {
   return (
     <div className="App">
+      {/* Puedes agregar un encabezado u otros elementos aquí */}
       <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.tsx</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
+        <h1>Mi Aplicación de Autos</h1>
       </header>
+
+      {/* Renderiza el componente CarList en el cuerpo principal */}
+      <main>
+        <CarList />
+      </main>
     </div>
   );
-}
+};
 
 export default App;

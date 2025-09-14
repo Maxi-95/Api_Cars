@@ -1,0 +1,24 @@
+.h3 {
+  width: 16%;
+  justify-content: start;
+  position: absolute;
+  align-items: start;
+  justify-content: right;
+}
+.card {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 30px;
+  border-radius: 20px;
+  height: 180px;
+  width: 350px;
+  background-color: rgb(240, 240, 240);
+}
+.carImage {
+  width: 240px;
+}
+.imagenDiv {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}

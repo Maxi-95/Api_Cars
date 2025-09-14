@@ -1,4 +1,8 @@
 export interface Car {
+  make: string;
+  model: string;
+  year: number;
+  // Agrega estas nuevas propiedades para que coincidan con tus datos
   city_mpg: number;
   class: string;
   combination_mpg: number;
@@ -7,8 +11,7 @@ export interface Car {
   drive_train: string;
   fuel_type: string;
   highway_mpg: number;
-  make: string;
-  model: string;
+  id: number;
   transmission: string;
-  year: number;
+  image?: string;
 }
